@@ -1,0 +1,58 @@
+
+
+
+Introduction
+Social engineering is the use of deception and manipulation to gain access to information or resources. Attackers use the Social Engineer Toolkit (SET) tool to gain access to sensitive information, such as passwords, by exploiting human weaknesses.
+Lab Objective
+This lab session demonstrates the steps involved in using SET to plan an attack. Upon completion of this lab, you will be able to:
+
+    Understand the concept of social engineering and its importance in network security.
+    Execute cmdlets in Terminal.
+    Initiate simulated Credential Harvester attack using SET.
+    Test the attack to get user credentials.
+
+Tool Used
+SET is an open-source and versatile penetration testing framework designed for simulating social engineering attacks. It automates various techniques used in social engineering attacks, allowing security professionals and ethical hackers to test and enhance the security awareness of organizations.
+Lab Prerequisites
+For this lab, the following prerequisites should be met:
+
+    Basic knowledge of the Linux command line interface.
+    SET should be installed in the system.
+
+Note
+For this lab, we have already installed SET in the virtual machine.
+Lab/Machine Environment
+You are provided with the Linux virtual machine. Sign in using the following credentials if asked:
+
+    Username: root
+    Password: ucertify
+
+PART A: Stopping the Apache HTTP Server
+
+Launch Terminal and execute the command to stop the Apache HTTP server.
+Show Steps
+PART B: Initiating the Credential Harvester Attack
+
+A Credential Harvester attack is an attack vector that creates a fake website that mimics the login page of a legitimate site. When users input their credentials, the information is captured, demonstrating the risks associated with phishing attacks.
+Open the second Terminal window and execute the commands to initiate the website attack vectors.
+Show Steps
+PART C: Testing the Attack
+
+Open the browser window and access the Google accounts with the IP address that you noted in Step 8 of PART B. Sign in with email as john12@mail.com and Password as john123456. Restore the second Terminal window and verify that the entered email and password are visible on the screen.
+Show Steps
+Lab Summary
+Now, you are equipped with the knowledge and skills to use SET to plan an attack. Here are some additional tasks/exercises that you can perform once this lab session is over:
+
+    Create custom phishing email templates using SET. Experiment with different email content, subject lines, and visual elements to understand how variations impact user interactions.
+    Explore obfuscation techniques within SET to disguise phishing URLs or payloads. Understand how obfuscation impacts the effectiveness of email filters and security solutions.
+    Practice SMS spoofing attacks using SET. Craft malicious SMS messages and assess their impact on target devices. Understand the challenges and considerations in SMS-based social engineering.
+    Integrate SET with the Metasploit Framework to leverage additional exploitation capabilities. Explore how Metasploit can enhance the impact of social engineering attacks.
+
+Solution Video
+video button press enter to play video
+Lesson
+Social Engineering and Wireless Security
+Automating Social Engineering
+Exam Objectives
+4. Network and Perimeter Hacking
+4.2. Social Engineering
